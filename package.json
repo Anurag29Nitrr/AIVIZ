@@ -1,0 +1,16 @@
+{
+  "name": "aiviz",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build:shared": "npm run build --workspace @aiviz/shared",
+    "dev:web": "npm run build:shared && npm run dev --workspace @aiviz/web",
+    "dev:api": "npm run build:shared && npm run dev --workspace @aiviz/api",
+    "build:web": "npm run build:shared && npm run build --workspace @aiviz/web",
+    "build:api": "npm run build:shared && npm run build --workspace @aiviz/api"
+  }
+}
